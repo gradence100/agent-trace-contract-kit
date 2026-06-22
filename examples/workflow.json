@@ -1,0 +1,6 @@
+{
+  "note": "Legacy compact workflow example retained for agent_system archetype context.",
+  "agents": ["observer", "builder", "verifier"],
+  "handoffs": ["observe", "build", "verify"],
+  "canonical_demo": "fixtures/pass.trace.jsonl + fixtures/pass.contract.yaml"
+}

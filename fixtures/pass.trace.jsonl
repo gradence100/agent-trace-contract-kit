@@ -1,0 +1,6 @@
+{"id":"evt-001","actor":"observer","type":"artifact","path":"artifacts/research-notes.md","summary":"input evidence collected"}
+{"id":"evt-002","actor":"observer","type":"handoff","to":"builder","artifacts":["artifacts/research-notes.md"],"summary":"handoff includes notes"}
+{"id":"evt-003","actor":"builder","type":"artifact","path":"artifacts/implementation.patch","summary":"implementation patch ready"}
+{"id":"evt-004","actor":"builder","type":"handoff","to":"verifier","artifacts":["artifacts/implementation.patch"],"summary":"implementation handed to verifier"}
+{"id":"evt-005","actor":"verifier","type":"artifact","path":"artifacts/verifier-report.md","summary":"verifier evidence recorded"}
+{"id":"evt-006","actor":"verifier","type":"final","status":"complete","summary":"review packet ready"}

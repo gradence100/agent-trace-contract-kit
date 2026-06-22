@@ -1,0 +1,34 @@
+{
+  "schema_version": "agent_trace_evidence_index_v1",
+  "generated_by": "agent-trace-contract-kit",
+  "verdict": "PASS",
+  "reason": "all required artifacts, handoffs, final status, and forbidden-action checks passed",
+  "trace_source": "fixtures/pass.trace.jsonl",
+  "contract_source": "fixtures/pass.contract.yaml",
+  "trace_event_count": 6,
+  "artifact_refs": [
+    "artifacts/implementation.patch",
+    "artifacts/research-notes.md",
+    "artifacts/verifier-report.md"
+  ],
+  "handoffs": [
+    {
+      "id": "evt-002",
+      "from": "observer",
+      "to": "builder",
+      "normalized": "observer->builder"
+    },
+    {
+      "id": "evt-004",
+      "from": "builder",
+      "to": "verifier",
+      "normalized": "builder->verifier"
+    }
+  ],
+  "forbidden_matches": [],
+  "missing_artifacts": [],
+  "missing_handoffs": [],
+  "final_status": "complete",
+  "final_status_expected": "complete",
+  "final_status_passed": true
+}

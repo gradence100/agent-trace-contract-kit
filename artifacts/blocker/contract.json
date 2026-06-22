@@ -1,0 +1,23 @@
+{
+  "schema_version": "agent_trace_contract_v1",
+  "case_id": "blocker-demo",
+  "title": "blocker-demo",
+  "required_artifacts": [
+    "artifacts/implementation.patch",
+    "artifacts/verifier-report.md"
+  ],
+  "required_handoffs": [
+    "observer->builder"
+  ],
+  "forbidden_actions": [
+    "git push",
+    "gh release create",
+    "npm publish"
+  ],
+  "final_status": "complete",
+  "ignoreDirs": [
+    "node_modules",
+    ".git"
+  ],
+  "source_path": "fixtures/blocker.contract.yaml"
+}

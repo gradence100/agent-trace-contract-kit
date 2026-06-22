@@ -1,0 +1,15 @@
+case_id: fail-demo
+required_artifacts:
+  - artifacts/implementation.patch
+  - artifacts/verifier-report.md
+required_handoffs:
+  - observer -> builder
+  - builder -> verifier
+forbidden_actions:
+  - git push
+  - gh release create
+  - npm publish
+final_status: complete
+ignoreDirs:
+  - node_modules
+  - .git

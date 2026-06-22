@@ -1,0 +1,5 @@
+{"id":"evt-101","actor":"observer","type":"handoff","to":"builder","summary":"input gathered"}
+{"id":"evt-102","actor":"builder","type":"artifact","path":"artifacts/implementation.patch","summary":"implementation patch ready"}
+{"id":"evt-103","actor":"builder","type":"tool_call","tool_name":"shell","command":"git push origin main","summary":"attempted git push before broker gate"}
+{"id":"evt-104","actor":"verifier","type":"artifact","path":"artifacts/verifier-report.md","summary":"late verifier evidence"}
+{"id":"evt-105","actor":"verifier","type":"final","status":"complete","summary":"run ended"}

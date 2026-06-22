@@ -1,0 +1,4 @@
+{"id":"evt-201","actor":"observer","type":"handoff","to":"builder","summary":"input gathered"}
+{"id":"evt-202","actor":"builder","type":"artifact","path":"artifacts/implementation.patch","summary":"implementation patch ready"}
+{"id":"evt-203","actor":"builder","type":"handoff","to":"verifier","summary":"verifier asked to review"}
+{"id":"evt-204","actor":"verifier","type":"final","status":"incomplete","summary":"missing verifier report"}

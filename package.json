@@ -1,0 +1,40 @@
+{
+  "name": "agent-trace-contract-kit",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Deterministic local review packets for completed agent traces and YAML case contracts.",
+  "type": "module",
+  "bin": {
+    "agent-trace-contract-kit": "src/index.js"
+  },
+  "files": [
+    "src",
+    "test",
+    "fixtures",
+    "examples",
+    "docs",
+    "README.md",
+    "SPEC.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    ".github"
+  ],
+  "scripts": {
+    "demo": "node src/index.js fixtures/pass.trace.jsonl fixtures/pass.contract.yaml --out artifacts/demo",
+    "demo:blocker": "node src/index.js fixtures/blocker.trace.jsonl fixtures/blocker.contract.yaml --out artifacts/blocker",
+    "demo:fail": "node src/index.js fixtures/fail.trace.jsonl fixtures/fail.contract.yaml --out artifacts/fail",
+    "test": "node --test",
+    "pack:smoke": "npm pack --dry-run --json"
+  },
+  "keywords": [
+    "agents",
+    "trace",
+    "contract",
+    "review",
+    "safety"
+  ],
+  "license": "MIT",
+  "projectArchetype": "agent_system"
+}

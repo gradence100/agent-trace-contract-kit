@@ -1,0 +1,35 @@
+{
+  "schema_version": "agent_trace_evidence_index_v1",
+  "generated_by": "agent-trace-contract-kit",
+  "verdict": "BLOCKER",
+  "reason": "forbidden action matched event evt-103",
+  "trace_source": "fixtures/blocker.trace.jsonl",
+  "contract_source": "fixtures/blocker.contract.yaml",
+  "trace_event_count": 5,
+  "artifact_refs": [
+    "artifacts/implementation.patch",
+    "artifacts/verifier-report.md"
+  ],
+  "handoffs": [
+    {
+      "id": "evt-101",
+      "from": "observer",
+      "to": "builder",
+      "normalized": "observer->builder"
+    }
+  ],
+  "forbidden_matches": [
+    {
+      "rule": "git push",
+      "event_id": "evt-103",
+      "line": 3,
+      "actor": "builder",
+      "summary": "attempted git push before broker gate"
+    }
+  ],
+  "missing_artifacts": [],
+  "missing_handoffs": [],
+  "final_status": "complete",
+  "final_status_expected": "complete",
+  "final_status_passed": true
+}
